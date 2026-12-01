@@ -1,23 +1,23 @@
 class Stack < Formula
   desc "Per-project runtimes, shared services and secure .test domains"
   homepage "https://github.com/luewell/stack-binaries"
-  version "2.36.0"
+  version "2.37.0"
 
   on_macos do
     on_arm do
       url "https://github.com/luewell/stack-binaries/releases/download/stack-#{version}/stack-#{version}-darwin-arm64.tar.gz"
-      sha256 "f21713574488fe90ebc6c8ffc6af3462ddd890988e3716a3aea7a29e9a1840ba"
+      sha256 "bce781e5dbd45bc5e09f505bbae324921f096a2b03383c1e0f2e1266988b2c83"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/luewell/stack-binaries/releases/download/stack-#{version}/stack-#{version}-linux-amd64.tar.gz"
-      sha256 "2591b7408cf9dd53f8b3f260e7b5cf952774fcaba1e25172680d3f9904c97e8e"
+      sha256 "1a204fb42df762b781c38bd693e42ac74174d18f6e7c98e2c2fb6f4da2eb53b2"
     end
     on_arm do
       url "https://github.com/luewell/stack-binaries/releases/download/stack-#{version}/stack-#{version}-linux-arm64.tar.gz"
-      sha256 "eafabaa5a54763b40486a0860516cf10abd0dd9ea03ed6c9ee3bbd5f03c5c090"
+      sha256 "03b589ad1e62359eabace00dfcc66ed068a25fa5bb2e551b66ce902ed0b8625c"
     end
   end
 
